@@ -57,6 +57,7 @@ npm test         # end-to-end tests (server must be running)
 
 - Demo admin login: `admin@dukanaipilot.app` / `admin123`
 - DB: SQLite file at `data/dukanaipilot.db` (override with `DUKAAN_DB`)
+- Deploy free on Render (no card): <https://render.com/deploy?repo=https://github.com/pranavmitkar96-netizen/dukanaipilot>
 
 ## Security notes
 
