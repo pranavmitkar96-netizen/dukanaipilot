@@ -96,14 +96,14 @@ function persistUser(user) {
   localStorage.setItem('dp_user', JSON.stringify(user));
 }
 async function login(email, password) {
-  const j = await API.req('/api/auth/login', { method: 'POST', body: { email: email, password: password } });
+  const j = await API.req('/api/auth/login', { method: 'POST', body: { email: String(email || '').trim(), password: password } });
   API.token = j.token;
   localStorage.setItem('dp_token', j.token);
   persistUser(j.user);
   location.hash = '#/dashboard';
 }
 async function register(name, email, password) {
-  const j = await API.req('/api/auth/register', { method: 'POST', body: { name: name, email: email, password: password } });
+  const j = await API.req('/api/auth/register', { method: 'POST', body: { name: String(name || '').trim(), email: String(email || '').trim(), password: password } });
   API.token = j.token;
   localStorage.setItem('dp_token', j.token);
   persistUser(j.user);
