@@ -1,0 +1,14 @@
+{
+  "name": "dukanaipilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DukaanPilot - all-in-one digital shop management for small Indian businesses",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node tests/test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
